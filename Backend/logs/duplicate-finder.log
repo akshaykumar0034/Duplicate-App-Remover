@@ -1,0 +1,167 @@
+2025-08-21T23:15:46.370+05:30  INFO 7760 --- [DuplicateFinder] [main] c.e.D.DuplicateFinderApplication         : Starting DuplicateFinderApplication using Java 24 with PID 7760 (E:\Project\IBM_FileManagement-main\target\classes started by VICTU in E:\Project\IBM_FileManagement-main)
+2025-08-21T23:15:46.372+05:30 DEBUG 7760 --- [DuplicateFinder] [main] c.e.D.DuplicateFinderApplication         : Running with Spring Boot v3.5.4, Spring v6.2.9
+2025-08-21T23:15:46.373+05:30  INFO 7760 --- [DuplicateFinder] [main] c.e.D.DuplicateFinderApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-08-21T23:15:47.429+05:30  INFO 7760 --- [DuplicateFinder] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-21T23:15:47.445+05:30  INFO 7760 --- [DuplicateFinder] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-21T23:15:47.445+05:30  INFO 7760 --- [DuplicateFinder] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-21T23:15:47.500+05:30  INFO 7760 --- [DuplicateFinder] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-21T23:15:47.500+05:30  INFO 7760 --- [DuplicateFinder] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1053 ms
+2025-08-21T23:15:47.681+05:30  INFO 7760 --- [DuplicateFinder] [main] c.e.D.service.CategorizationService      : Successfully loaded 10 categorization rules.
+2025-08-21T23:15:47.857+05:30  WARN 7760 --- [DuplicateFinder] [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 5f04ed5f-e2cc-4386-a40d-f0361390e2a6
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-08-21T23:15:47.865+05:30  INFO 7760 --- [DuplicateFinder] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-08-21T23:15:48.088+05:30  INFO 7760 --- [DuplicateFinder] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-21T23:15:48.095+05:30  INFO 7760 --- [DuplicateFinder] [main] c.e.D.DuplicateFinderApplication         : Started DuplicateFinderApplication in 2.31 seconds (process running for 2.838)
+2025-08-21T23:17:57.509+05:30  INFO 7760 --- [DuplicateFinder] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-21T23:17:57.513+05:30  INFO 7760 --- [DuplicateFinder] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-21T23:17:57.522+05:30  INFO 7760 --- [DuplicateFinder] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 8 ms
+2025-08-21T23:17:57.636+05:30  INFO 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.FileHashingService         : Starting file scan and hashing for directory: E:\test_files\test_files
+2025-08-21T23:17:57.651+05:30  INFO 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.FileHashingService         : Scan completed. Found 4 files.
+2025-08-21T23:17:57.653+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      : Checking file: bike.jpg
+2025-08-21T23:17:57.653+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'jdk': false
+2025-08-21T23:17:57.654+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'eclipse': false
+2025-08-21T23:17:57.654+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'idea': false
+2025-08-21T23:17:57.654+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'vscode': false
+2025-08-21T23:17:57.654+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'netbeans': false
+2025-08-21T23:17:57.654+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Java Files' with keyword 'java': false
+2025-08-21T23:17:57.654+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Java Files' with keyword 'class': false
+2025-08-21T23:17:57.654+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Python Scripts' with keyword 'py': false
+2025-08-21T23:17:57.654+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Python Scripts' with keyword 'python': false
+2025-08-21T23:17:57.655+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'html': false
+2025-08-21T23:17:57.655+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'css': false
+2025-08-21T23:17:57.655+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'js': false
+2025-08-21T23:17:57.655+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'ts': false
+2025-08-21T23:17:57.655+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'json': false
+2025-08-21T23:17:57.655+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'npm': false
+2025-08-21T23:17:57.655+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'C++ Files' with keyword 'cpp': false
+2025-08-21T23:17:57.655+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'C++ Files' with keyword 'h': false
+2025-08-21T23:17:57.655+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'C++ Files' with keyword 'cxx': false
+2025-08-21T23:17:57.656+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Configuration Files' with keyword 'xml': false
+2025-08-21T23:17:57.656+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Configuration Files' with keyword 'yml': false
+2025-08-21T23:17:57.656+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Configuration Files' with keyword 'yaml': false
+2025-08-21T23:17:57.656+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Configuration Files' with keyword 'properties': false
+2025-08-21T23:17:57.656+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Configuration Files' with keyword 'ini': false
+2025-08-21T23:17:57.656+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Browsers' with keyword 'chrome': false
+2025-08-21T23:17:57.656+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Browsers' with keyword 'firefox': false
+2025-08-21T23:17:57.656+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Browsers' with keyword 'safari': false
+2025-08-21T23:17:57.656+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Browsers' with keyword 'edge': false
+2025-08-21T23:17:57.656+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Browsers' with keyword 'opera': false
+2025-08-21T23:17:57.657+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Office Suites' with keyword 'office': false
+2025-08-21T23:17:57.657+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Office Suites' with keyword 'word': false
+2025-08-21T23:17:57.657+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Office Suites' with keyword 'excel': false
+2025-08-21T23:17:57.657+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Office Suites' with keyword 'powerpoint': false
+2025-08-21T23:17:57.657+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Office Suites' with keyword 'libreoffice': false
+2025-08-21T23:17:57.657+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Media Players' with keyword 'vlc': false
+2025-08-21T23:17:57.657+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Media Players' with keyword 'spotify': false
+2025-08-21T23:17:57.657+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Media Players' with keyword 'itunes': false
+2025-08-21T23:17:57.657+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Media Players' with keyword 'winamp': false
+2025-08-21T23:17:57.658+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Media Players' with keyword 'jpg': true
+2025-08-21T23:17:57.658+05:30  INFO 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      : File 'bike.jpg' categorized as 'Media Players'.
+2025-08-21T23:17:57.658+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      : Checking file: hello world.pdf
+2025-08-21T23:17:57.658+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'jdk': false
+2025-08-21T23:17:57.658+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'eclipse': false
+2025-08-21T23:17:57.658+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'idea': false
+2025-08-21T23:17:57.659+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'vscode': false
+2025-08-21T23:17:57.659+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'netbeans': false
+2025-08-21T23:17:57.659+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Java Files' with keyword 'java': false
+2025-08-21T23:17:57.659+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Java Files' with keyword 'class': false
+2025-08-21T23:17:57.659+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Python Scripts' with keyword 'py': false
+2025-08-21T23:17:57.659+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Python Scripts' with keyword 'python': false
+2025-08-21T23:17:57.659+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'html': false
+2025-08-21T23:17:57.659+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'css': false
+2025-08-21T23:17:57.659+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'js': false
+2025-08-21T23:17:57.660+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'ts': false
+2025-08-21T23:17:57.660+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'json': false
+2025-08-21T23:17:57.660+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'npm': false
+2025-08-21T23:17:57.660+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'C++ Files' with keyword 'cpp': false
+2025-08-21T23:17:57.660+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'C++ Files' with keyword 'h': true
+2025-08-21T23:17:57.660+05:30  INFO 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      : File 'hello world.pdf' categorized as 'C++ Files'.
+2025-08-21T23:17:57.660+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      : Checking file: new text document.txt
+2025-08-21T23:17:57.660+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'jdk': false
+2025-08-21T23:17:57.660+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'eclipse': false
+2025-08-21T23:17:57.661+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'idea': false
+2025-08-21T23:17:57.661+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'vscode': false
+2025-08-21T23:17:57.661+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'netbeans': false
+2025-08-21T23:17:57.661+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Java Files' with keyword 'java': false
+2025-08-21T23:17:57.661+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Java Files' with keyword 'class': false
+2025-08-21T23:17:57.661+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Python Scripts' with keyword 'py': false
+2025-08-21T23:17:57.661+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Python Scripts' with keyword 'python': false
+2025-08-21T23:17:57.661+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'html': false
+2025-08-21T23:17:57.661+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'css': false
+2025-08-21T23:17:57.661+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'js': false
+2025-08-21T23:17:57.661+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'ts': false
+2025-08-21T23:17:57.661+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'json': false
+2025-08-21T23:17:57.661+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'npm': false
+2025-08-21T23:17:57.661+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'C++ Files' with keyword 'cpp': false
+2025-08-21T23:17:57.662+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'C++ Files' with keyword 'h': false
+2025-08-21T23:17:57.662+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'C++ Files' with keyword 'cxx': false
+2025-08-21T23:17:57.662+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Configuration Files' with keyword 'xml': false
+2025-08-21T23:17:57.662+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Configuration Files' with keyword 'yml': false
+2025-08-21T23:17:57.662+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Configuration Files' with keyword 'yaml': false
+2025-08-21T23:17:57.662+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Configuration Files' with keyword 'properties': false
+2025-08-21T23:17:57.662+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Configuration Files' with keyword 'ini': false
+2025-08-21T23:17:57.662+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Browsers' with keyword 'chrome': false
+2025-08-21T23:17:57.662+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Browsers' with keyword 'firefox': false
+2025-08-21T23:17:57.663+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Browsers' with keyword 'safari': false
+2025-08-21T23:17:57.663+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Browsers' with keyword 'edge': false
+2025-08-21T23:17:57.663+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Browsers' with keyword 'opera': false
+2025-08-21T23:17:57.663+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Office Suites' with keyword 'office': false
+2025-08-21T23:17:57.663+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Office Suites' with keyword 'word': false
+2025-08-21T23:17:57.663+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Office Suites' with keyword 'excel': false
+2025-08-21T23:17:57.663+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Office Suites' with keyword 'powerpoint': false
+2025-08-21T23:17:57.663+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Office Suites' with keyword 'libreoffice': false
+2025-08-21T23:17:57.663+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Media Players' with keyword 'vlc': false
+2025-08-21T23:17:57.664+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Media Players' with keyword 'spotify': false
+2025-08-21T23:17:57.664+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Media Players' with keyword 'itunes': false
+2025-08-21T23:17:57.664+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Media Players' with keyword 'winamp': false
+2025-08-21T23:17:57.664+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Media Players' with keyword 'jpg': false
+2025-08-21T23:17:57.664+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Documents' with keyword 'txt': true
+2025-08-21T23:17:57.664+05:30  INFO 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      : File 'new text document.txt' categorized as 'Documents'.
+2025-08-21T23:17:57.664+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      : Checking file: unique.txt
+2025-08-21T23:17:57.664+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'jdk': false
+2025-08-21T23:17:57.664+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'eclipse': false
+2025-08-21T23:17:57.664+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'idea': false
+2025-08-21T23:17:57.664+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'vscode': false
+2025-08-21T23:17:57.664+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Development Tools' with keyword 'netbeans': false
+2025-08-21T23:17:57.664+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Java Files' with keyword 'java': false
+2025-08-21T23:17:57.665+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Java Files' with keyword 'class': false
+2025-08-21T23:17:57.665+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Python Scripts' with keyword 'py': false
+2025-08-21T23:17:57.665+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Python Scripts' with keyword 'python': false
+2025-08-21T23:17:57.665+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'html': false
+2025-08-21T23:17:57.665+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'css': false
+2025-08-21T23:17:57.665+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'js': false
+2025-08-21T23:17:57.665+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'ts': false
+2025-08-21T23:17:57.665+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'json': false
+2025-08-21T23:17:57.665+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Development' with keyword 'npm': false
+2025-08-21T23:17:57.665+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'C++ Files' with keyword 'cpp': false
+2025-08-21T23:17:57.665+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'C++ Files' with keyword 'h': false
+2025-08-21T23:17:57.666+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'C++ Files' with keyword 'cxx': false
+2025-08-21T23:17:57.666+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Configuration Files' with keyword 'xml': false
+2025-08-21T23:17:57.666+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Configuration Files' with keyword 'yml': false
+2025-08-21T23:17:57.666+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Configuration Files' with keyword 'yaml': false
+2025-08-21T23:17:57.666+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Configuration Files' with keyword 'properties': false
+2025-08-21T23:17:57.666+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Configuration Files' with keyword 'ini': false
+2025-08-21T23:17:57.666+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Browsers' with keyword 'chrome': false
+2025-08-21T23:17:57.666+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Browsers' with keyword 'firefox': false
+2025-08-21T23:17:57.666+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Browsers' with keyword 'safari': false
+2025-08-21T23:17:57.666+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Browsers' with keyword 'edge': false
+2025-08-21T23:17:57.666+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Web Browsers' with keyword 'opera': false
+2025-08-21T23:17:57.667+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Office Suites' with keyword 'office': false
+2025-08-21T23:17:57.667+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Office Suites' with keyword 'word': false
+2025-08-21T23:17:57.667+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Office Suites' with keyword 'excel': false
+2025-08-21T23:17:57.667+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Office Suites' with keyword 'powerpoint': false
+2025-08-21T23:17:57.667+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Office Suites' with keyword 'libreoffice': false
+2025-08-21T23:17:57.667+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Media Players' with keyword 'vlc': false
+2025-08-21T23:17:57.667+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Media Players' with keyword 'spotify': false
+2025-08-21T23:17:57.667+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Media Players' with keyword 'itunes': false
+2025-08-21T23:17:57.667+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Media Players' with keyword 'winamp': false
+2025-08-21T23:17:57.667+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Media Players' with keyword 'jpg': false
+2025-08-21T23:17:57.667+05:30 DEBUG 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      :  - against rule 'Documents' with keyword 'txt': true
+2025-08-21T23:17:57.667+05:30  INFO 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      : File 'unique.txt' categorized as 'Documents'.
+2025-08-21T23:17:57.667+05:30  INFO 7760 --- [DuplicateFinder] [http-nio-8080-exec-4] c.e.D.service.CategorizationService      : Completed file categorization. Found 3 categories.
+2025-08-21T23:18:54.753+05:30  INFO 7760 --- [DuplicateFinder] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-21T23:18:54.766+05:30  INFO 7760 --- [DuplicateFinder] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
